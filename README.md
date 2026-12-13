@@ -27,6 +27,8 @@ Software Engineer II at Bradesco, one of Brazil's largest banks (intern to SE II
 
 GitHub GH-600 · Microsoft Azure AI Fundamentals (AI-900)
 
-**Stack:** Python, TypeScript, FastAPI, Next.js, LlamaIndex, Qdrant, Cloudflare Workers, Kotlin
+**AI Stack:** Python, MCP, LlamaIndex, OpenAI and Anthropic APIs, Azure OpenAI, pgvector, Qdrant
+
+**Backend & Infra:** Java (Spring Boot), FastAPI, TypeScript, PostgreSQL, Redis, Kubernetes, OpenTelemetry
 
 [LinkedIn](https://www.linkedin.com/in/johnlaff)
